@@ -1,70 +1,89 @@
-# Getting Started with Create React App
+# CryptoSecure Pro 🔒
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Une application web moderne et sécurisée pour le chiffrement et le déchiffrement de messages, construite avec React et CryptoJS.
 
-## Available Scripts
+## 🌟 Caractéristiques
 
-In the project directory, you can run:
+- **Chiffrement multiple** : Support de plusieurs algorithmes de chiffrement
+  - AES (recommandé)
+  - DES
+  - TripleDES
+  - RC4
+  - Rabbit
+  - Fonctions de hachage (SHA256, SHA512, MD5)
+- **Mode message temporaire** : Messages auto-destructibles après lecture
+- **Interface moderne** : Design élégant et responsive avec Tailwind CSS
+- **Sécurité locale** : Tout le traitement est effectué côté client
+- **Copie rapide** : Boutons de copie pour les messages chiffrés/déchiffrés
+- **Export de données** : Possibilité d'exporter les messages en JSON
 
-### `npm start`
+## 🚀 Installation
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+1. Clonez le repository :
+```bash
+git clone https://github.com/Clementabcd/cryptosecure-pro.git
+cd cryptosecure-pro
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+2. Installez les dépendances :
+```bash
+npm install
+```
 
-### `npm test`
+3. Lancez l'application :
+```bash
+npm start
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+L'application sera disponible à l'adresse [http://localhost:3000](http://localhost:3000)
 
-### `npm run build`
+## 🔧 Technologies utilisées
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **React** - Framework JavaScript
+- **CryptoJS** - Bibliothèque de cryptographie
+- **Tailwind CSS** - Framework CSS utilitaire
+- **Lucide React** - Icônes modernes
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛡️ Sécurité
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Tout le chiffrement est effectué localement dans le navigateur
+- Aucune donnée n'est transmise à des serveurs externes
+- Les messages temporaires sont stockés uniquement en mémoire
+- Les clés de chiffrement ne sont jamais sauvegardées
 
-### `npm run eject`
+## 💻 Utilisation
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+1. **Chiffrement de message**
+   - Entrez votre message
+   - Choisissez un algorithme
+   - Définissez une clé de chiffrement
+   - Cliquez sur "Chiffrer le message"
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+2. **Déchiffrement de message**
+   - Collez le message chiffré
+   - Entrez la clé de chiffrement
+   - Sélectionnez le même algorithme
+   - Cliquez sur "Déchiffrer le message"
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+3. **Mode temporaire**
+   - Activez le mode message temporaire
+   - Le message sera supprimé après lecture
+   - Idéal pour les informations sensibles
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📝 License
 
-## Learn More
+MIT
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🤝 Contribution
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Les contributions sont les bienvenues ! N'hésitez pas à :
 
-### Code Splitting
+1. Fork le projet
+2. Créer une branche (`git checkout -b feature/amelioration`)
+3. Commit vos changements (`git commit -m 'Ajout de fonctionnalité'`)
+4. Push sur la branche (`git push origin feature/amelioration`)
+5. Ouvrir une Pull Request
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 📞 Support
 
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Pour signaler un bug ou proposer une fonctionnalité, merci d'ouvrir une issue sur GitHub.
